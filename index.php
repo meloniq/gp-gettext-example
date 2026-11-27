@@ -6,10 +6,10 @@ require __DIR__ . '/header.php';
 ?>
 
 
-<!-- zwraca tłumaczenie -->
+<!-- returns translation -->
 <p><?php echo __('Hello world!'); ?></p>
 
-<!-- wyświetla tłumaczenie -->
+<!-- displays translation -->
 <p><?php _e('Displayed text'); ?></p>
 
 
